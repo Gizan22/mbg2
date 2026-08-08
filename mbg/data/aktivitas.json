@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "waktu": "07:00",
+        "pengguna": "Sistem",
+        "aktivitas": "Seed",
+        "keterangan": "Data awal dimuat (JSON)"
+    },
+    {
+        "id": 2,
+        "waktu": "07:30",
+        "pengguna": "Petugas MBG",
+        "aktivitas": "Pengambilan",
+        "keterangan": "Budi Santoso mengambil MBG"
+    },
+    {
+        "id": 3,
+        "waktu": "07:35",
+        "pengguna": "Petugas MBG",
+        "aktivitas": "Pengambilan",
+        "keterangan": "Citra Lestari mengambil MBG"
+    },
+    {
+        "waktu": "15:26",
+        "pengguna": "Administrator",
+        "aktivitas": "Login",
+        "keterangan": "Masuk sebagai admin",
+        "id": 4
+    },
+    {
+        "waktu": "15:55",
+        "pengguna": "Administrator",
+        "aktivitas": "Login",
+        "keterangan": "Masuk sebagai admin",
+        "id": 5
+    },
+    {
+        "waktu": "15:56",
+        "pengguna": "Andi Pratama",
+        "aktivitas": "Mengambil MBG",
+        "keterangan": "Petugas: Administrator",
+        "id": 6
+    },
+    {
+        "waktu": "15:56",
+        "pengguna": "Andi Pratama",
+        "aktivitas": "Konfirmasi Pengembalian",
+        "keterangan": "Status: Belum Dikembalikan — Kondisi: Baik",
+        "id": 7
+    },
+    {
+        "waktu": "15:56",
+        "pengguna": "Administrator",
+        "aktivitas": "Update Stok",
+        "keterangan": "Disediakan 100, dibagikan 90",
+        "id": 8
+    },
+    {
+        "waktu": "16:00",
+        "pengguna": "Administrator",
+        "aktivitas": "Login",
+        "keterangan": "Masuk sebagai admin",
+        "id": 9
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "siswa_id": 3,
+        "waktu_ambil": "2026-08-08 07:35",
+        "status_pengembalian": "Sudah Dikembalikan",
+        "kondisi_wadah": "Baik",
+        "petugas": "Petugas MBG"
+    },
+    {
+        "id": 2,
+        "siswa_id": 7,
+        "waktu_ambil": "2026-08-08 07:45",
+        "status_pengembalian": "Sudah Dikembalikan",
+        "kondisi_wadah": "Baik",
+        "petugas": "Petugas MBG"
+    },
+    {
+        "siswa_id": 1,
+        "waktu_ambil": "08 August 2026 - 15:56",
+        "status_pengembalian": "Belum Dikembalikan",
+        "kondisi_wadah": "Baik",
+        "petugas": "Administrator",
+        "id": 3
+    }
+]
